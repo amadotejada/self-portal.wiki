@@ -1,1 +1,0 @@
-Step 1. App Mgmt Tool Requirements
